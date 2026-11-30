@@ -1,0 +1,57 @@
+{
+  "sample_count": 2,
+  "total_fields": 6,
+  "exact_matches": 6,
+  "field_accuracy": 1,
+  "average_similarity": 1,
+  "per_document": [
+    {
+      "file": "fiche_fr.png",
+      "language": "fr",
+      "fields": {
+        "company_name": {
+          "expected": "Atlas Medical Services SARL",
+          "predicted": "Atlas Medical Services SARL",
+          "exact_match": true,
+          "similarity": 1
+        },
+        "tax_id": {
+          "expected": "MF-2026-047193",
+          "predicted": "MF-2026-047193",
+          "exact_match": true,
+          "similarity": 1
+        },
+        "address": {
+          "expected": "18 Rue Ibn Sina Casablanca Maroc",
+          "predicted": "18 Rue Ibn Sina Casablanca Maroc",
+          "exact_match": true,
+          "similarity": 1
+        }
+      }
+    },
+    {
+      "file": "fiche_ar.png",
+      "language": "ar",
+      "fields": {
+        "company_name": {
+          "expected": "شركة النور للخدمات الطبية",
+          "predicted": "شركة النور للخدمات الطبية",
+          "exact_match": true,
+          "similarity": 1
+        },
+        "tax_id": {
+          "expected": "MF-2026-082614",
+          "predicted": "MF-2026-082614",
+          "exact_match": true,
+          "similarity": 1
+        },
+        "address": {
+          "expected": "شارع محمد الخامس الرباط المغرب",
+          "predicted": "شارع محمد الخامس الرباط المغرب",
+          "exact_match": true,
+          "similarity": 1
+        }
+      }
+    }
+  ]
+}
