@@ -1,0 +1,16 @@
+[
+  {
+    "file": "fiche_fr.png",
+    "language": "fr",
+    "company_name": "Atlas Medical Services SARL",
+    "tax_id": "MF-2026-047193",
+    "address": "18 Rue Ibn Sina Casablanca Maroc"
+  },
+  {
+    "file": "fiche_ar.png",
+    "language": "ar",
+    "company_name": "شركة النور للخدمات الطبية",
+    "tax_id": "MF-2026-082614",
+    "address": "شارع محمد الخامس الرباط المغرب"
+  }
+]
