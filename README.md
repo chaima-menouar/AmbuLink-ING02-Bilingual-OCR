@@ -27,3 +27,24 @@ The OCR pipeline uses image pixels only for extraction. Ground truth is read sol
 This baseline cannot generalize to different layouts, rotations, scans, handwriting or low-quality images without further detection and validation. See report/evaluation.md.
 
 All details are fictional; no real business data is used.
+
+## Visual samples (renderable directly on GitHub)
+
+French fictional form: [view fiche_fr.svg](data/samples/fiche_fr.svg)
+
+Arabic fictional form: [view fiche_ar.svg](data/samples/fiche_ar.svg)
+
+![French example](data/samples/fiche_fr.svg)
+
+![Arabic example](data/samples/fiche_ar.svg)
+
+The Python generator creates equivalent OCR-ready PNG sample images when run. The downloadable local bundle contains the generated PNG images as well.
+
+## Code and evidence
+
+- [OCR pipeline](src/ocr.py)
+- [Synthetic image generation](scripts/generate_samples.py)
+- [JSON outputs](outputs/fiche_fr.json) and [Arabic JSON](outputs/fiche_ar.json)
+- [Measured metrics](outputs/metrics.json)
+- [Evaluation and limitations](report/evaluation.md)
+- [Automated tests](tests/test_pipeline.py)
